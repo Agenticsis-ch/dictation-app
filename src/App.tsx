@@ -132,8 +132,8 @@ export default function App() {
           </p>
           <p className="text-sm text-neutral-500 mt-2">
             Get in touch or write to{' '}
-            <a href="mailto:info@agenticsis.top" className="text-violet-400 hover:text-violet-300 transition-colors">
-              info@agenticsis.top
+            <a href="mailto:info@agenticsis.ch" className="text-violet-400 hover:text-violet-300 transition-colors">
+              info@agenticsis.ch
             </a>{' '}
             — we'll make it yours.
           </p>
